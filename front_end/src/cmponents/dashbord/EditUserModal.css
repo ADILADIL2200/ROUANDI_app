@@ -1,0 +1,152 @@
+.eum-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: eum-fade-in 0.2s ease;
+}
+
+@keyframes eum-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.eum-modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 560px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
+  animation: eum-slide-up 0.25s ease;
+  overflow: hidden;
+}
+
+@keyframes eum-slide-up {
+  from { transform: translateY(30px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.eum-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.eum-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin: 0;
+}
+
+.eum-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+
+.eum-close:hover {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.eum-close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.eum-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.eum-row {
+  display: flex;
+  gap: 16px;
+}
+
+.eum-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+}
+
+.eum-field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+}
+
+.eum-field input,
+.eum-field select {
+  padding: 10px 12px;
+  border: 1.5px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111;
+  outline: none;
+  transition: border-color 0.2s;
+  background: #fafafa;
+}
+
+.eum-field input:focus,
+.eum-field select:focus {
+  border-color: #6366f1;
+  background: #fff;
+}
+
+.eum-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.eum-btn {
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.eum-btn.cancel {
+  background: #f5f5f5;
+  color: #555;
+}
+
+.eum-btn.cancel:hover {
+  background: #ebebeb;
+}
+
+.eum-btn.save {
+  background: #6366f1;
+  color: #fff;
+}
+
+.eum-btn.save:hover {
+  background: #4f46e5;
+}
+
+.eum-btn.save:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,314 @@
+/* =============================
+   Printer Modal CSS — Branded
+============================= */
+
+/* Overlay */
+.site-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+/* Modal container */
+.site-modal {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2.5rem 3rem;
+  width: 100%;
+  max-width: 920px;
+  box-shadow:
+    0 2px 4px rgba(0,0,0,0.04),
+    0 8px 24px rgba(0,0,0,0.10),
+    0 24px 48px rgba(0,0,0,0.08);
+  position: relative;
+  animation: modalFadeIn 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  max-height: 92vh;
+  overflow-y: auto;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Modal Header */
+.site-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.site-modal-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.3px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.site-modal-header h2::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: rgba(144, 16, 35, 0.7);
+  border-radius: 3px;
+}
+
+.site-modal-close {
+  background: #f5f5f7;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #6b7280;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+  flex-shrink: 0;
+}
+
+.site-modal-close:hover {
+  background: rgba(144, 16, 35, 0.08);
+  color: rgba(144, 16, 35, 1);
+  transform: rotate(90deg);
+}
+
+/* Section dividers */
+.site-form-section {
+  border-top: 1px solid #f3f4f6;
+  padding-top: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.site-form-section-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.25rem;
+}
+
+/* Modal Form */
+.site-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Form Groups */
+.site-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.site-form-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #374151;
+  letter-spacing: 0.01em;
+}
+
+/* Inputs / Selects / Textarea */
+.site-form-group input,
+.site-form-group select,
+.site-form-group textarea {
+  padding: 0.7rem 1rem;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #111827;
+  background: #fafafa;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  width: 100%;
+  font-family: inherit;
+}
+
+.site-form-group input::placeholder,
+.site-form-group textarea::placeholder {
+  color: #c4c9d4;
+}
+
+.site-form-group input:hover,
+.site-form-group select:hover,
+.site-form-group textarea:hover {
+  border-color: rgba(144, 16, 35, 0.35);
+  background: #fff;
+}
+
+.site-form-group input:focus,
+.site-form-group select:focus,
+.site-form-group textarea:focus {
+  border-color: rgba(144, 16, 35, 0.7);
+  box-shadow: 0 0 0 3px rgba(144, 16, 35, 0.1);
+  background: #fff;
+}
+
+.site-form-group select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7280' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  padding-right: 2.5rem;
+  cursor: pointer;
+}
+
+.site-form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+  line-height: 1.6;
+}
+
+/* Form Rows */
+.site-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* State badge indicator */
+.site-form-group select[name="etat"] option[value="operationnelle"] { color: #059669; }
+.site-form-group select[name="etat"] option[value="en_panne"]       { color: #dc2626; }
+.site-form-group select[name="etat"] option[value="en_maintenance"] { color: #d97706; }
+.site-form-group select[name="etat"] option[value="hors_service"]   { color: #6b7280; }
+
+/* Modal Footer */
+.site-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Buttons */
+.site-btn-cancel {
+  padding: 0.65rem 1.5rem;
+  border-radius: 10px;
+  border: 1.5px solid #e5e7eb;
+  background: #fff;
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+  font-family: inherit;
+}
+
+.site-btn-cancel:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+  color: #374151;
+}
+
+.site-btn-submit {
+  padding: 0.65rem 1.75rem;
+  border-radius: 10px;
+  border: none;
+  background: rgba(144, 16, 35, 0.7);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.15s, box-shadow 0.18s;
+  font-family: inherit;
+  letter-spacing: 0.01em;
+}
+
+.site-btn-submit:hover {
+  background: rgba(144, 16, 35, 0.9);
+  box-shadow: 0 4px 14px rgba(144, 16, 35, 0.35);
+  transform: translateY(-1px);
+}
+
+.site-btn-submit:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: none;
+}
+
+/* Scrollbar */
+.site-modal::-webkit-scrollbar { width: 6px; }
+.site-modal::-webkit-scrollbar-thumb {
+  background: rgba(144, 16, 35, 0.2);
+  border-radius: 6px;
+}
+.site-modal::-webkit-scrollbar-track { background: transparent; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .site-modal {
+    padding: 1.5rem;
+    border-radius: 16px;
+  }
+
+  .site-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .site-modal-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .site-modal-footer {
+    flex-direction: column-reverse;
+  }
+
+  .site-btn-cancel,
+  .site-btn-submit {
+    width: 100%;
+    text-align: center;
+    padding: 0.75rem;
+  }
+}
+
+/* Alerts */
+.site-alert {
+  margin: 0 1.5rem 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.site-alert-error {
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
+
+.site-alert-success {
+  background-color: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+/* Field-level errors */
+.field-error {
+  display: block;
+  color: #dc2626;
+  font-size: 0.775rem;
+  margin-top: 3px;
+}
+
+.input-error {
+  border-color: #dc2626 !important;
+  background-color: #fff5f5;
+}

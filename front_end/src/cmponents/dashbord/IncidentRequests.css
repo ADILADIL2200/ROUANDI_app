@@ -1,0 +1,146 @@
+/* WRAPPER */
+.ir-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* TABLE */
+.ir-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+.ir-table thead {
+  background: #f4f6fb;
+}
+
+.ir-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e8eaf0;
+}
+
+.ir-table td {
+  padding: 11px 16px;
+  color: #333;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ir-table tbody tr:hover {
+  background: #f9faff;
+}
+
+/* BADGES */
+.ir-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* PRIORITE */
+.priorite-basse     { background: #e8f5e9; color: #2e7d32; }
+.priorite-normale   { background: #e3f2fd; color: #1565c0; }
+.priorite-haute     { background: #fff3e0; color: #e65100; }
+.priorite-urgente   { background: #fdecea; color: #c62828; }
+
+/* STATUT */
+.statut-en_attente  { background: #fff8e1; color: #f57f17; }
+.statut-affectee    { background: #e3f2fd; color: #1565c0; }
+.statut-en_cours    { background: #ede7f6; color: #4527a0; }
+.statut-resolue     { background: #e8f5e9; color: #2e7d32; }
+.statut-cloturee    { background: #f5f5f5; color: #616161; }
+
+/* STATES */
+.ir-loading {
+  padding: 20px;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.ir-error {
+  padding: 20px;
+  color: #c62828;
+  font-size: 0.95rem;
+}
+/* Modal overlay */
+.ir-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.ir-modal {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.ir-modal h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.ir-phone-input {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ir-modal-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* WhatsApp button */
+.ir-btn-whatsapp {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  flex: 1;
+}
+
+.ir-btn-whatsapp:hover {
+  background: #1ebe5d;
+}
+
+/* Cancel button */
+.ir-btn-cancel {
+  background: #f0f0f0;
+  color: #333;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  flex: 1;
+}
+
+.ir-btn-cancel:hover {
+  background: #ddd;
+}
